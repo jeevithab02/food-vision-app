@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+streamlit
+tensorflow
+pillow
+sqlalchemy
+pandas
+requests
