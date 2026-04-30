@@ -8,10 +8,13 @@
 ---
 
 ## 📸 Demo Preview
-> *(Add your GIF or screenshots here — this is what recruiters look at FIRST)*
 
 ![Demo GIF](demo.gif)
 
+## 📷 Screenshots
+
+![Screenshot 1](screenshot1.png)
+![Screenshot 2](screenshot2.png)
 ---
 
 ## 🌟 Why This Project Stands Out
